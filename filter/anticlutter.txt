@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Anti-Clutter BR
-! Version: 2026.12.05.0857
-! Last modified: 05 Dec 2026 08:57 UTC
+! Version: 2026.12.23.2012
+! Last modified: 23 Dec 2026 20:12 UTC
 ! Expires: 2 days
 ! Description: Filtros contra anti-adblock, paywall, pop-ups e anúncios em sites brasileiros, complementando listas internacionais sem conflitar com elas.
 ! Homepage: https://github.com/fmpallini/anti-clutter
@@ -51,10 +51,6 @@ netdeal.js*$script
 ||abril.com.br/wp-content/plugins/abril-plugins/abril-paywall/js/$script,~third-party
 ||abril.com.br/wp-content/plugins/abril-plugins/abril-adblock-detector/$script,~third-party
 
-! Fivewall - https://fivewall.com.br
-||fivewall.com.br^$third-party
-fivewall.js*$script
-
 !------------------------------------------------------------------!
 !------------------------- Aborrecimentos -------------------------!
 !------------------------------------------------------------------!
@@ -62,7 +58,6 @@ fivewall.js*$script
 ! 2024-02-21 https://statusinvest.com.br
 statusinvest.com.br##.to-load.pt-5.pr-sm-0.pl-sm-0.ads-lazy-group
 statusinvest.com.br##.container-home-ads-thin.container
-||pushnews.eu^$third-party
 ! UOL - https://www.uol.com.br
 ! $important: o bloqueador do Vivaldi só aplicou estas duas regras com ele. O Adblock Plus rejeita a regra
 ! inteira por causa do $important, daí a cópia sem ele logo abaixo de cada uma.
